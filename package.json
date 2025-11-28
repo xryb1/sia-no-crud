@@ -1,0 +1,26 @@
+{
+    "name": "ecommerce-store",
+    "private": true,
+    "version": "1.0.0",
+    "description": "E-commerce store built with Laravel 12",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite dev",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "@tailwindcss/aspect-ratio": "^0.4.2",
+        "@tailwindcss/forms": "^0.5.7",
+        "@tailwindcss/typography": "^0.5.10",
+        "@vitejs/plugin-react": "^4.2.1",
+        "autoprefixer": "^10.4.16",
+        "axios": "^1.6.2",
+        "laravel-vite-plugin": "^1.0.0",
+        "postcss": "^8.4.32",
+        "tailwindcss": "^3.4.0",
+        "vite": "^7.2.4"
+    },
+    "dependencies": {
+        "alpinejs": "^3.13.5"
+    }
+}
